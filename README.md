@@ -119,8 +119,7 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | Linear Regression | Regression exercises | Python · Jupyter · Netlify | [Live](https://frankberrocal-regression1.netlify.app) |
 | Analyseur Linguistique du Français | French language analysis tool | Python · FastAPI · GCP | [Live](https://analyseur-linguistique-du-fran-ais-par-frank-berr-712270261037.us-west1.run.app) |
 | Rank 3 Tensor Visualization | Representation of the coordinates of a 3x256x256 rank 3 tensor | Typescript · Vite · HTML | [Live](https://rank-3-tensor-by-frank-berrocal-712270261037.us-west1.run.app) |
-| Free Style Sim | Simulation of biological movement of competitive swimming for self learning | Typescript · Vite · HTML | [Live](https://effortless-swim-3d-kinematics-biomechanical-strok.ai.studio) |
-| Portfolio | This is a portfolio for software projects created during my learning at Bow Valley College | React · SQL · HMTL | [Live](https://www.youtube.com/watch?v=_XmFb2TKLPA) |
+
  
 ---
 
@@ -129,7 +128,14 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | App | Description | Stack | Link |
 |---|---|---|---|
 | SlideStage | Simplified PDF viewer | Python · FastAPI · GCP | [Live](https://slidestage.ai.studio) |
-
+| Le Livre Jaune | Multi-language translation including endangered languages | Python · FastAPI · GCP | [Live](https://le-livre-jaune-par-frank-berrocal-2026-712270261037.us-west1.run.app) |
+| Braiding Machine | Product simulation | Python · FastAPI · GCP | [Live](https://braiding-machine-simulation-by-frank-berrocal-712270261037.us-west1.run.app) |
+| Cafe des Verbes | French verbes conjugation | Python · FastAPI · GCP | [Live](https://caf-des-verbes-par-frank-berrocal-712270261037.us-west1.run.app) |
+| Solarium | Simulation of solar energy production parameters | Python · FastAPI · GCP | [Live]([https://slidestage.ai.studio](https://solarium-712270261037.us-west1.run.app)) |
+| SlideStage | Simplified PDF viewer | Python · FastAPI · GCP | [Live](https://slidestage.ai.studio) |
+| Free Style Sim | Simulation of biological movement of competitive swimming for self learning | Typescript · Vite · HTML | [Live](https://effortless-swim-3d-kinematics-biomechanical-strok.ai.studio) |
+| CMM Metrology Simulator | Simulation of a Coordinated Measurement Machine | Python · FastAPI · GCP | [Live](https://cmm-metrology-simulator.ai.studio) |
+| Portfolio | This is a portfolio for software projects created during my learning at Bow Valley College | React · SQL · HMTL | [Live](https://www.youtube.com/watch?v=_XmFb2TKLPA) |
  
 ---
  
