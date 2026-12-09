@@ -131,7 +131,7 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | Le Livre Jaune | Multi-language translation including endangered languages | Python · FastAPI · GCP | [Live](https://le-livre-jaune-par-frank-berrocal-2026-712270261037.us-west1.run.app) |
 | Braiding Machine | Product simulation | Python · FastAPI · GCP | [Live](https://braiding-machine-simulation-by-frank-berrocal-712270261037.us-west1.run.app) |
 | Cafe des Verbes | French verbes conjugation | Python · FastAPI · GCP | [Live](https://caf-des-verbes-par-frank-berrocal-712270261037.us-west1.run.app) |
-| Solarium | Simulation of solar energy production parameters | Python · FastAPI · GCP | [Live]([https://slidestage.ai.studio](https://solarium-712270261037.us-west1.run.app)) |
+| Solarium | Simulation of solar energy production parameters | Python · FastAPI · GCP | [Live]([https://slidestage.ai.studio](https://solarium-712270261037.us-west1.run.app) |
 | SlideStage | Simplified PDF viewer | Python · FastAPI · GCP | [Live](https://slidestage.ai.studio) |
 | Free Style Sim | Simulation of biological movement of competitive swimming for self learning | Typescript · Vite · HTML | [Live](https://effortless-swim-3d-kinematics-biomechanical-strok.ai.studio) |
 | CMM Metrology Simulator | Simulation of a Coordinated Measurement Machine | Python · FastAPI · GCP | [Live](https://cmm-metrology-simulator.ai.studio) |
