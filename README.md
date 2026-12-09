@@ -123,6 +123,15 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | Portfolio | This is a portfolio for software projects created during my learning at Bow Valley College | React · SQL · HMTL | [Live](https://www.youtube.com/watch?v=_XmFb2TKLPA) |
  
 ---
+
+## Other Solutions
+ 
+| App | Description | Stack | Link |
+|---|---|---|---|
+| SlideStage | Simplified PDF viewer | Python · FastAPI · GCP | [Live](https://slidestage.ai.studio) |
+
+ 
+---
  
 ## Professional Timeline
  
