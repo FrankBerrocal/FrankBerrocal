@@ -135,6 +135,7 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | SlideStage | Simplified PDF viewer | Python · FastAPI · GCP | [Live](https://slidestage.ai.studio) |
 | Free Style Sim | Simulation of biological movement of competitive swimming for self learning | Typescript · Vite · HTML | [Live](https://effortless-swim-3d-kinematics-biomechanical-strok.ai.studio) |
 | CMM Metrology Simulator | Simulation of a Coordinated Measurement Machine | Python · FastAPI · GCP | [Live](https://cmm-metrology-simulator.ai.studio) |
+| AgroDecision | Dynamic Knowledge Management solution | Python · FastAPI · GCP | [Live](https://herramienta-din-mica-de-decisiones-proceso-agr-co.ai.studio) |
 | Portfolio | This is a portfolio for software projects created during my learning at Bow Valley College | React · SQL · HMTL | [Live](https://www.youtube.com/watch?v=_XmFb2TKLPA) |
  
 ---
