@@ -113,7 +113,8 @@ Data Engineer with 20+ years of pipeline design, relational database architectur
 | App | Description | Stack | Link |
 |---|---|---|---|
 | DMAICNav | DMAIC workflow navigator | Python · FastAPI · GCP | [Live](https://six-sigma-dmaic-navigator-712270261037.us-west1.run.app) |
-| Set Visualiser | SEt theory calculations | Python · FastAPI · GCP | [Live](https://set-theory-visualizer-by-frank-berrocal.ai.studio) |
+| Set Visualiser | Set theory calculations | TextScript · FastAPI · GCP | [Live](https://set-theory-visualizer-by-frank-berrocal.ai.studio) |
+| DuCode | Programming code analyser | TextScript · FastAPI · GCP | [Live](https://ducode.ai.studio) |
 | Géo3D Pro | 3D geometric calculations | Python · FastAPI · GCP | [Live](https://g-o3d-pro-par-frank-berrocal-2026-712270261037.us-west1.run.app) |
 | POLYCALC | 2D geometric calculations | Python · FastAPI · GCP | [Live](https://polycalc-frank-berrocal-2026-712270261037.us-west1.run.app) |
 | ML Predictions | Supervised ML exercises | Python · Jupyter · Netlify | [Live](https://frankberrocal-ml1.netlify.app) |
